@@ -1,0 +1,3 @@
+Hello, world!
+Today is December 19.
+The sun is shining.
